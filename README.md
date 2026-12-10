@@ -1,6 +1,6 @@
-# Comrade Collins Chimaobi Opara – Official Campaign Website
+# Dr. Collins Chimaobi Opara – Official Campaign Website
 
-**Candidate:** Comrade Collins Chimaobi Opara  
+**Candidate:** Dr. Collins Chimaobi Opara  
 **Political Party:** Labour Party  
 **Constituency:** AMAC/Bwari Federal Constituency, Federal Capital Territory (FCT), Nigeria  
 **Campaign:** 2027 National Assembly Campaign  
@@ -10,7 +10,7 @@
 
 ## 1. Project Overview
 
-The Comrade Collins Chimaobi Opara Campaign Website is a web-based information, communication and engagement platform developed to provide a central online presence for the candidate and his 2027 National Assembly campaign.
+The Dr. Collins Chimaobi Opara Campaign Website is a web-based information, communication and engagement platform developed to provide a central online presence for the candidate and his 2027 National Assembly campaign.
 
 The platform is designed to communicate campaign information, present the candidate's development agenda, document community engagements, publish campaign news and provide channels through which members of the public can connect with and support the campaign.
 
@@ -307,8 +307,8 @@ The project includes `.gitignore` and `.env.example` files to support safer conf
 
 ## 10. Project Ownership and Development
 
-**Project:** Comrade Collins Chimaobi Opara Campaign Website  
-**Candidate:** Comrade Collins Chimaobi Opara  
+**Project:** Dr. Collins Chimaobi Opara Campaign Website  
+**Candidate:** Dr. Collins Chimaobi Opara  
 **Political Party:** Labour Party  
 **Constituency:** AMAC/Bwari Federal Constituency, FCT, Nigeria  
 **Campaign Year:** 2027
