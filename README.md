@@ -50,7 +50,7 @@ Introduces the candidate, campaign identity, key messages and major website sect
 
 ### About
 
-Provides information about Comrade Collins Chimaobi Opara, his background, public activities and campaign vision.
+Provides information about Dr. Collins Chimaobi Opara, his background, public activities and campaign vision.
 
 ### Manifesto
 

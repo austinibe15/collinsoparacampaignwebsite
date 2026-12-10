@@ -1,6 +1,6 @@
 
 /* =========================================================
-   COMRADE COLLINS CHIMAOBI OPARA CAMPAIGN WEBSITE
+   DR. COLLINS CHIMAOBI OPARA CAMPAIGN WEBSITE
    Main JavaScript Application
 ========================================================= */
 
