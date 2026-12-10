@@ -12,7 +12,8 @@
     content="Get the latest campaign news, community engagement reports, announcements, media coverage and official statements from Comrade Collins Chimaobi Opara, AMAC/Bwari Federal Constituency."
   />
 
-  <meta name="keywords"
+  <meta
+    name="keywords"
     content="Collins Chimaobi Opara, AMAC Bwari, campaign news, community engagement, campaign updates, Labour Party, Abuja"
   />
 
@@ -20,6 +21,212 @@
 
   <link rel="stylesheet" href="../assets/css/styles.css" />
   <link rel="stylesheet" href="../assets/css/updates.css" />
+
+  <!-- UPCOMING OUTREACH ANNOUNCEMENT STYLES -->
+  <style>
+    .outreach-announcement {
+      padding: 65px 20px;
+      background: #f4f8f4;
+    }
+
+    .outreach-announcement-inner {
+      max-width: 1150px;
+      margin: 0 auto;
+    }
+
+    .outreach-heading {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 30px;
+    }
+
+    .outreach-heading h2 {
+      margin: 10px 0;
+    }
+
+    .outreach-heading p {
+      line-height: 1.7;
+    }
+
+    .outreach-feature {
+      display: grid;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: 32px;
+      align-items: center;
+      padding: 25px;
+      background: #ffffff;
+      border: 1px solid #e0e9e1;
+      border-radius: 16px;
+      box-shadow: 0 10px 35px rgba(0, 0, 0, 0.055);
+    }
+
+    .outreach-flyer {
+      display: block;
+      overflow: hidden;
+      border-radius: 10px;
+      background: #edf2ed;
+    }
+
+    .outreach-flyer img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-height: 720px;
+      object-fit: contain;
+    }
+
+    .outreach-content {
+      min-width: 0;
+    }
+
+    .outreach-status {
+      display: inline-block;
+      margin-bottom: 14px;
+      padding: 7px 13px;
+      border-radius: 30px;
+      background: #e5f5e9;
+      color: #087b35;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.7px;
+      text-transform: uppercase;
+    }
+
+    .outreach-content h3 {
+      margin: 0 0 14px;
+      color: #153b25;
+      font-size: clamp(1.4rem, 3vw, 2rem);
+      line-height: 1.35;
+    }
+
+    .outreach-content > p {
+      color: #58645c;
+      line-height: 1.8;
+    }
+
+    .outreach-details {
+      display: grid;
+      gap: 14px;
+      margin: 22px 0;
+      padding: 20px;
+      background: #f7faf7;
+      border-left: 4px solid #087b35;
+      border-radius: 7px;
+    }
+
+    .outreach-detail {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .outreach-detail-icon {
+      flex: 0 0 27px;
+      color: #087b35;
+      font-size: 1.15rem;
+      font-weight: 800;
+    }
+
+    .outreach-detail strong {
+      display: block;
+      margin-bottom: 3px;
+      color: #203b29;
+    }
+
+    .outreach-detail span {
+      display: block;
+      color: #58645c;
+      line-height: 1.55;
+    }
+
+    .outreach-beneficiaries {
+      margin: 20px 0;
+    }
+
+    .outreach-beneficiaries h4 {
+      margin-bottom: 10px;
+      color: #203b29;
+    }
+
+    .outreach-beneficiaries ul {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px 18px;
+      margin: 0;
+      padding-left: 20px;
+      color: #58645c;
+      line-height: 1.6;
+    }
+
+    .outreach-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .outreach-flyer-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 18px;
+      border: 1px solid #087b35;
+      border-radius: 6px;
+      color: #087b35;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .outreach-flyer-link:hover {
+      background: #edf7ef;
+    }
+
+    .outreach-card-label {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 5px 10px;
+      border-radius: 20px;
+      background: #e5f5e9;
+      color: #087b35;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .outreach-card-details {
+      margin: 12px 0;
+      padding: 12px;
+      background: #f5f9f5;
+      border-radius: 7px;
+      color: #46554a;
+      font-size: 0.9rem;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 760px) {
+      .outreach-announcement {
+        padding: 45px 16px;
+      }
+
+      .outreach-feature {
+        grid-template-columns: 1fr;
+        gap: 22px;
+        padding: 16px;
+      }
+
+      .outreach-flyer img {
+        max-height: none;
+      }
+
+      .outreach-beneficiaries ul {
+        grid-template-columns: 1fr;
+      }
+
+      .outreach-content h3 {
+        font-size: 1.45rem;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -28,10 +235,10 @@
     <div id="site-header"></div>
   </header>
 
-
   <!-- =====================================================
        NEWSROOM HERO
   ====================================================== -->
+
   <section class="updates-hero">
 
     <div class="container updates-hero-content">
@@ -58,11 +265,12 @@
 
   </section>
 
-
   <!-- =====================================================
        NEWSROOM INTRODUCTION
   ====================================================== -->
+
   <section class="section">
+
     <div class="container updates-intro">
 
       <span class="eyebrow">INFORMATION &amp; ENGAGEMENT</span>
@@ -83,12 +291,194 @@
       </p>
 
     </div>
+
   </section>
 
+  <!-- =====================================================
+       UPCOMING COMMUNITY OUTREACH
+  ====================================================== -->
+
+  <section class="outreach-announcement" id="upcoming-outreach">
+
+    <div class="outreach-announcement-inner">
+
+      <div class="outreach-heading">
+
+        <span class="eyebrow">UPCOMING COMMUNITY OUTREACH</span>
+
+        <h2 class="title">
+          Community Feeding Outreach
+        </h2>
+
+        <p>
+          OMA Foundation for Health and Development announces
+          a community feeding initiative in support of
+          Dr. Collins Chimaobi Opara's campaign.
+        </p>
+
+      </div>
+
+      <article class="outreach-feature">
+
+        <!-- ORIGINAL EVENT FLYER -->
+
+        <a
+          href="../assets/img/oma-foundation-community-feeding-13-december-2026.jpg"
+          class="outreach-flyer"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="View the original OMA Foundation community feeding outreach flyer"
+        >
+
+          <img
+            src="../assets/img/oma-foundation-community-feeding-13-december-2026.jpg"
+            alt="OMA Foundation for Health and Development community feeding outreach flyer scheduled for 13 December 2026 at Kalamajiji Airport Road, AMAC, Abuja."
+            loading="lazy"
+          />
+
+        </a>
+
+        <!-- EVENT INFORMATION -->
+
+        <div class="outreach-content">
+
+          <span class="outreach-status">
+            Upcoming Event
+          </span>
+
+          <h3>
+            Providing Nutritious Meals to Vulnerable Individuals
+            in the Community
+          </h3>
+
+          <p>
+            OMA Foundation for Health and Development is organising
+            a community feeding outreach aimed at providing
+            nutritious meals to vulnerable individuals.
+          </p>
+
+          <p>
+            The initiative is presented in support of
+            Dr. Collins Chimaobi Opara's campaign and reflects
+            the importance of community solidarity, compassion
+            and support for individuals who may need assistance.
+          </p>
+
+          <div class="outreach-details">
+
+            <div class="outreach-detail">
+
+              <span class="outreach-detail-icon" aria-hidden="true">
+                &#128197;
+              </span>
+
+              <div>
+                <strong>Date</strong>
+                <span>Sunday, 13 December 2026</span>
+              </div>
+
+            </div>
+
+            <div class="outreach-detail">
+
+              <span class="outreach-detail-icon" aria-hidden="true">
+                &#128205;
+              </span>
+
+              <div>
+                <strong>Venue</strong>
+                <span>
+                  Kalamajiji Airport Road, AMAC, Abuja
+                </span>
+              </div>
+
+            </div>
+
+            <div class="outreach-detail">
+
+              <span class="outreach-detail-icon" aria-hidden="true">
+                &#127963;
+              </span>
+
+              <div>
+                <strong>Organiser</strong>
+                <span>
+                  OMA Foundation for Health and Development
+                </span>
+              </div>
+
+            </div>
+
+            <div class="outreach-detail">
+
+              <span class="outreach-detail-icon" aria-hidden="true">
+                &#127873;
+              </span>
+
+              <div>
+                <strong>Outreach Activity</strong>
+                <span>
+                  Community feeding and provision of nutritious meals
+                  to vulnerable individuals.
+                </span>
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="outreach-beneficiaries">
+
+            <h4>
+              Intended Beneficiaries
+            </h4>
+
+            <ul>
+              <li>The elderly</li>
+              <li>Persons with disabilities</li>
+              <li>Widows and single mothers</li>
+              <li>Other vulnerable and needy individuals</li>
+            </ul>
+
+          </div>
+
+          <p>
+            The campaign acknowledges the importance of initiatives
+            that promote compassion, dignity and community support.
+          </p>
+
+          <div class="outreach-actions">
+
+            <a
+              href="../assets/img/oma-foundation-community-feeding-13-december-2026.jpg"
+              class="btn btn-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Event Flyer
+            </a>
+
+            <a
+              href="contact.html"
+              class="outreach-flyer-link"
+            >
+              Contact the Campaign
+            </a>
+
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </section>
 
   <!-- =====================================================
        FEATURED CAMPAIGN STORY
   ====================================================== -->
+
   <section class="section section-soft">
 
     <div class="container">
@@ -101,7 +491,6 @@
         </div>
 
       </div>
-
 
       <article class="updates-featured">
 
@@ -118,7 +507,6 @@
           </span>
 
         </div>
-
 
         <div class="updates-featured-content">
 
@@ -158,10 +546,10 @@
 
   </section>
 
-
   <!-- =====================================================
        LATEST CAMPAIGN UPDATES
   ====================================================== -->
+
   <section class="section" id="latest-updates">
 
     <div class="container">
@@ -175,8 +563,8 @@
         development priorities and official announcements.
       </p>
 
-
       <!-- NEWS SEARCH -->
+
       <div class="updates-search-area">
 
         <div class="updates-search">
@@ -197,8 +585,8 @@
 
       </div>
 
-
       <!-- NEWS CATEGORY FILTERS -->
+
       <div class="updates-filters" aria-label="Filter news by category">
 
         <button class="update-filter active" data-filter="all" type="button">
@@ -223,12 +611,84 @@
 
       </div>
 
-
       <!-- NEWS CARDS -->
+
       <div class="updates-grid" id="updates-grid">
 
+        <!-- STORY 1: OMA FOUNDATION COMMUNITY FEEDING OUTREACH -->
 
-        <!-- STORY 1: IMO CAMPAIGN FLAG-OFF -->
+        <article
+          class="update-card"
+          data-category="community announcements"
+        >
+
+          <a
+            href="../assets/img/oma-foundation-community-feeding-13-december-2026.jpg"
+            class="update-card-image"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="View the OMA Foundation community feeding outreach flyer"
+          >
+
+            <img
+              src="../assets/img/oma-foundation-community-feeding-13-december-2026.jpg"
+              alt="OMA Foundation community feeding outreach scheduled for 13 December 2026."
+              loading="lazy"
+            />
+
+          </a>
+
+          <div class="update-card-content">
+
+            <span class="outreach-card-label">
+              Upcoming Outreach
+            </span>
+
+            <span class="update-category">
+              COMMUNITY ENGAGEMENT
+            </span>
+
+            <span class="update-date">
+              13 December 2026
+            </span>
+
+            <h3>
+              OMA Foundation Announces Community Feeding Outreach
+              in Support of Collins Opara Campaign
+            </h3>
+
+            <p>
+              OMA Foundation for Health and Development is organising
+              a community feeding initiative to provide nutritious
+              meals to vulnerable individuals in the community.
+            </p>
+
+            <div class="outreach-card-details">
+
+              <strong>Venue:</strong>
+              Kalamajiji Airport Road, AMAC, Abuja.
+
+              <br />
+
+              <strong>Beneficiaries:</strong>
+              The elderly, persons with disabilities, widows,
+              single mothers and other vulnerable individuals.
+
+            </div>
+
+            <a
+              href="#upcoming-outreach"
+              class="text-link"
+            >
+              View Event Details
+            </a>
+
+          </div>
+
+        </article>
+
+        <!-- STORY 2: IMO CAMPAIGN FLAG-OFF -->
+
         <article class="update-card" data-category="campaign">
 
           <a
@@ -256,11 +716,13 @@
             </span>
 
             <h3>
-              Labour Party Leaders Visit Owerri to Flag Off Imo National/State Assembly Candidates Elections
+              Labour Party Leaders Visit Owerri to Flag Off Imo
+              National/State Assembly Candidates Elections
             </h3>
 
             <p>
-              Labour Party National Leaders visit Owerri-Imo State to flag off Imo National/State Assembly Candidates Elections
+              Labour Party National Leaders visit Owerri, Imo State,
+              to flag off Imo National/State Assembly Candidates Elections.
             </p>
 
             <a
@@ -274,8 +736,8 @@
 
         </article>
 
+        <!-- STORY 3: UNITY MANDATE -->
 
-        <!-- STORY 2: UNITY MANDATE -->
         <article class="update-card" data-category="campaign">
 
           <a
@@ -320,8 +782,8 @@
 
         </article>
 
+        <!-- STORY 4: COMMUNITY ENGAGEMENT -->
 
-        <!-- STORY 3: COMMUNITY ENGAGEMENT -->
         <article class="update-card" data-category="community">
 
           <a
@@ -366,8 +828,8 @@
 
         </article>
 
+        <!-- STORY 5: DEVELOPMENT AGENDA -->
 
-        <!-- STORY 4: DEVELOPMENT AGENDA -->
         <article class="update-card" data-category="development">
 
           <a
@@ -412,11 +874,10 @@
 
         </article>
 
-
       </div>
 
-
       <!-- NO SEARCH RESULTS -->
+
       <div class="updates-no-results" id="updates-no-results" hidden>
 
         <h3>No matching updates found</h3>
@@ -431,10 +892,10 @@
 
   </section>
 
-
   <!-- =====================================================
        CAMPAIGN MEDIA GALLERY
   ====================================================== -->
+
   <section class="section section-soft">
 
     <div class="container">
@@ -447,7 +908,6 @@
         A visual record of campaign engagements, community
         activities and moments from across the constituency.
       </p>
-
 
       <div class="updates-gallery">
 
@@ -468,7 +928,6 @@
 
         </a>
 
-
         <a
           href="../assets/img/collins-tiv-youth-support.jpg"
           class="updates-gallery-item"
@@ -485,7 +944,6 @@
           <span>Youth Engagement</span>
 
         </a>
-
 
         <a
           href="../assets/img/collins-opara-portrait.jpg"
@@ -504,8 +962,8 @@
 
         </a>
 
-
         <!-- IMO CAMPAIGN FLAG-OFF GALLERY LINK -->
+
         <a
           href="../news/imo-campaign-flagoff.html"
           class="updates-gallery-item"
@@ -521,8 +979,8 @@
 
         </a>
 
-
         <!-- JOE AJAERO - PRESIDENT OF THE NIGERIA LABOUR CONGRESS -->
+
         <a
           href="../assets/img/comrade-Ajero.jpg"
           class="updates-gallery-item"
@@ -543,8 +1001,8 @@
 
         </a>
 
-
         <!-- ROCHAS OKOROCHA - FORMER GOVERNOR OF IMO STATE -->
+
         <a
           href="../assets/img/comrade-Rochas Okorocha.jpg"
           class="updates-gallery-item"
@@ -579,10 +1037,10 @@
 
   </section>
 
-
   <!-- =====================================================
        PRESS RELEASES AND PUBLIC STATEMENTS
   ====================================================== -->
+
   <section class="section">
 
     <div class="container press-section">
@@ -614,7 +1072,6 @@
 
       </div>
 
-
       <div class="press-icon" aria-hidden="true">
 
         <svg viewBox="0 0 64 64">
@@ -629,10 +1086,10 @@
 
   </section>
 
-
   <!-- =====================================================
        FOLLOW THE CAMPAIGN
   ====================================================== -->
+
   <section class="section section-soft">
 
     <div class="container updates-closing">
@@ -669,16 +1126,16 @@
 
   </section>
 
-
   <!-- =====================================================
        FOOTER
   ====================================================== -->
+
   <footer class="site-footer">
     <div id="site-footer"></div>
   </footer>
 
-
   <!-- SCRIPTS -->
+
   <script src="../assets/js/main.js"></script>
   <script src="../assets/js/chat-widget.js"></script>
   <script src="../assets/js/updates.js"></script>
